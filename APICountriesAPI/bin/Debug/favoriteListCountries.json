@@ -1,0 +1,26 @@
+[
+  {
+    "name": {
+      "common": "Italy",
+      "official": "Italian Republic"
+    },
+    "common": "Italy",
+    "official": "Italian Republic"
+  },
+  {
+    "name": {
+      "common": "Spain",
+      "official": "Kingdom of Spain"
+    },
+    "common": "Spain",
+    "official": "Kingdom of Spain"
+  },
+  {
+    "name": {
+      "common": "Cuba",
+      "official": "Republic of Cuba"
+    },
+    "common": "Cuba",
+    "official": "Republic of Cuba"
+  }
+]

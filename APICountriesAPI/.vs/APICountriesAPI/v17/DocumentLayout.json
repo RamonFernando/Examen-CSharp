@@ -1,0 +1,109 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Ramon\\Ramon Dropbox\\Ramon Perez\\PC\\Desktop\\Informatica\\08_C#_CursoOficialDAW\\APICountriesAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{57CFE76F-DE13-48AC-AE04-5E2FBD6268DE}|APICountriesAPI.csproj|C:\\Users\\Ramon\\Ramon Dropbox\\Ramon Perez\\PC\\Desktop\\Informatica\\08_C#_CursoOficialDAW\\APICountriesAPI\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57CFE76F-DE13-48AC-AE04-5E2FBD6268DE}|APICountriesAPI.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57CFE76F-DE13-48AC-AE04-5E2FBD6268DE}|APICountriesAPI.csproj|C:\\Users\\Ramon\\Ramon Dropbox\\Ramon Perez\\PC\\Desktop\\Informatica\\08_C#_CursoOficialDAW\\APICountriesAPI\\services\\apisavejson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57CFE76F-DE13-48AC-AE04-5E2FBD6268DE}|APICountriesAPI.csproj|solutionrelative:services\\apisavejson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57CFE76F-DE13-48AC-AE04-5E2FBD6268DE}|APICountriesAPI.csproj|C:\\Users\\Ramon\\Ramon Dropbox\\Ramon Perez\\PC\\Desktop\\Informatica\\08_C#_CursoOficialDAW\\APICountriesAPI\\services\\apiloadjson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57CFE76F-DE13-48AC-AE04-5E2FBD6268DE}|APICountriesAPI.csproj|solutionrelative:services\\apiloadjson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57CFE76F-DE13-48AC-AE04-5E2FBD6268DE}|APICountriesAPI.csproj|c:\\users\\ramon\\ramon dropbox\\ramon perez\\pc\\desktop\\informatica\\08_c#_cursooficialdaw\\apicountriesapi\\controllers\\apicontrollers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57CFE76F-DE13-48AC-AE04-5E2FBD6268DE}|APICountriesAPI.csproj|solutionrelative:controllers\\apicontrollers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57CFE76F-DE13-48AC-AE04-5E2FBD6268DE}|APICountriesAPI.csproj|C:\\Users\\Ramon\\Ramon Dropbox\\Ramon Perez\\PC\\Desktop\\Informatica\\08_C#_CursoOficialDAW\\APICountriesAPI\\models\\models.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57CFE76F-DE13-48AC-AE04-5E2FBD6268DE}|APICountriesAPI.csproj|solutionrelative:models\\models.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "APISaveJson.cs",
+              "DocumentMoniker": "C:\\Users\\Ramon\\Ramon Dropbox\\Ramon Perez\\PC\\Desktop\\Informatica\\08_C#_CursoOficialDAW\\APICountriesAPI\\Services\\APISaveJson.cs",
+              "RelativeDocumentMoniker": "Services\\APISaveJson.cs",
+              "ToolTip": "C:\\Users\\Ramon\\Ramon Dropbox\\Ramon Perez\\PC\\Desktop\\Informatica\\08_C#_CursoOficialDAW\\APICountriesAPI\\Services\\APISaveJson.cs",
+              "RelativeToolTip": "Services\\APISaveJson.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T12:02:36.405Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "APILoadJson.cs",
+              "DocumentMoniker": "C:\\Users\\Ramon\\Ramon Dropbox\\Ramon Perez\\PC\\Desktop\\Informatica\\08_C#_CursoOficialDAW\\APICountriesAPI\\Services\\APILoadJson.cs",
+              "RelativeDocumentMoniker": "Services\\APILoadJson.cs",
+              "ToolTip": "C:\\Users\\Ramon\\Ramon Dropbox\\Ramon Perez\\PC\\Desktop\\Informatica\\08_C#_CursoOficialDAW\\APICountriesAPI\\Services\\APILoadJson.cs",
+              "RelativeToolTip": "Services\\APILoadJson.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T12:02:23.833Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "APIControllers.cs",
+              "DocumentMoniker": "C:\\Users\\Ramon\\Ramon Dropbox\\Ramon Perez\\PC\\Desktop\\Informatica\\08_C#_CursoOficialDAW\\APICountriesAPI\\Controllers\\APIControllers.cs",
+              "RelativeDocumentMoniker": "Controllers\\APIControllers.cs",
+              "ToolTip": "C:\\Users\\Ramon\\Ramon Dropbox\\Ramon Perez\\PC\\Desktop\\Informatica\\08_C#_CursoOficialDAW\\APICountriesAPI\\Controllers\\APIControllers.cs",
+              "RelativeToolTip": "Controllers\\APIControllers.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T12:00:14.228Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Models.cs",
+              "DocumentMoniker": "C:\\Users\\Ramon\\Ramon Dropbox\\Ramon Perez\\PC\\Desktop\\Informatica\\08_C#_CursoOficialDAW\\APICountriesAPI\\Models\\Models.cs",
+              "RelativeDocumentMoniker": "Models\\Models.cs",
+              "ToolTip": "C:\\Users\\Ramon\\Ramon Dropbox\\Ramon Perez\\PC\\Desktop\\Informatica\\08_C#_CursoOficialDAW\\APICountriesAPI\\Models\\Models.cs",
+              "RelativeToolTip": "Models\\Models.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T11:57:01.757Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Ramon\\Ramon Dropbox\\Ramon Perez\\PC\\Desktop\\Informatica\\08_C#_CursoOficialDAW\\APICountriesAPI\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Ramon\\Ramon Dropbox\\Ramon Perez\\PC\\Desktop\\Informatica\\08_C#_CursoOficialDAW\\APICountriesAPI\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAH4AAAAAAAAAAAAowIAAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T11:55:27.228Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
